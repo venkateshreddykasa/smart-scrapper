@@ -1,0 +1,64 @@
+{
+  "jobs": {
+    "description": "Configuration for job listing sites",
+    "sites": {
+      "remoteok.com": {
+        "base_url": "https://remoteok.com",
+        "list_selector": "tr.job",
+        "fields": {
+          "title": {"selector": "td.company h2", "attr": "text"},
+          "company": {"selector": "td.company h3", "attr": "text"},
+          "tags": {"selector": "td.tags .tag", "attr": "text", "multiple": true},
+          "url": {"selector": "a.preventLink", "attr": "href"},
+          "salary": {"selector": "td.salary", "attr": "text"},
+          "date": {"selector": "td time", "attr": "datetime"}
+        }
+      },
+      "generic_job": {
+        "description": "Fallback heuristics for unknown job sites",
+        "heuristics": true,
+        "patterns": {
+          "title": ["h1.job-title", "h2.job-title", ".job-title", "[class*='title']", "h1", "h2"],
+          "company": [".company-name", ".employer", "[class*='company']", "[class*='employer']"],
+          "location": [".location", ".job-location", "[class*='location']"],
+          "salary": [".salary", ".compensation", "[class*='salary']", "[class*='pay']"],
+          "description": [".job-description", ".description", "[class*='description']", "article p"]
+        }
+      }
+    }
+  },
+  "news": {
+    "description": "Configuration for news sites",
+    "sites": {
+      "generic_news": {
+        "description": "Heuristic fallback for news sites",
+        "heuristics": true,
+        "patterns": {
+          "title": ["h1.article-title", "h1.headline", ".article-title", "h1", "h2.title"],
+          "author": [".author", ".byline", "[class*='author']", "[rel='author']"],
+          "date": ["time[datetime]", ".date", ".published", "[class*='date']"],
+          "body": ["article", ".article-body", ".post-content", ".entry-content", "main p"],
+          "category": [".category", ".tag", "[class*='category']", "[class*='section']"],
+          "summary": ["meta[name='description']", ".summary", ".excerpt", "[class*='summary']"]
+        }
+      }
+    }
+  },
+  "ecommerce": {
+    "description": "Configuration for e-commerce product pages",
+    "sites": {
+      "generic_ecommerce": {
+        "description": "Heuristic fallback for product sites",
+        "heuristics": true,
+        "patterns": {
+          "name": ["h1.product-title", "h1.product-name", "[class*='product-title']", "h1"],
+          "price": [".price", ".product-price", "[class*='price']", "[itemprop='price']"],
+          "rating": [".rating", ".stars", "[class*='rating']", "[itemprop='ratingValue']"],
+          "reviews_count": [".reviews-count", "[class*='review-count']", "[itemprop='reviewCount']"],
+          "availability": [".availability", "[class*='stock']", "[class*='availability']"],
+          "description": [".product-description", "[itemprop='description']", ".description"]
+        }
+      }
+    }
+  }
+}

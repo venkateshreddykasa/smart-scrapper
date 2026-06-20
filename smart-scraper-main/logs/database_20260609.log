@@ -1,0 +1,2 @@
+2026-06-09 19:43:03 | DEBUG    | database | Table 'test_jobs' ready with 11 columns
+2026-06-09 19:43:03 | DEBUG    | database | DB | op=INSERT | table=test_jobs | rows=7

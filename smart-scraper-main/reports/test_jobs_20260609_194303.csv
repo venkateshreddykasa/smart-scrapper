@@ -1,0 +1,8 @@
+﻿id,title,company,location,salary,tags,url,date,salary_normalized
+1,Senior Python Developer,Google Llc,Remote,$120k-$180k,"Python, Django, AWS",https://example.com/job/1,2 days ago,120000-180000
+2,Backend Engineer,Stripe,Remote,$100k-$150k,"Python, Go, Kubernetes",https://example.com/job/2,1 week ago,100000-150000
+3,Data Scientist,Netflix,"Los Angeles, CA",$130k-$200k,"Python, ML, TensorFlow",https://example.com/job/3,3 days ago,130000-200000
+4,Fullstack Developer,Airbnb,Remote,$110k-$160k,"React, Python, PostgreSQL",https://example.com/job/4,today,110000-160000
+5,Ml Engineer,Openai,"San Francisco, CA",$200k-$350k,"Python, PyTorch, CUDA",https://example.com/job/5,5 days ago,200000-350000
+6,Devops Engineer,Amazon,Remote,$115k-$170k,"AWS, Terraform, Docker, Python",https://example.com/job/6,1 day ago,115000-170000
+7,Data Engineer,Spotify,Remote,$95k-$140k,"Python, Spark, Kafka",https://example.com/job/7,4 days ago,95000-140000

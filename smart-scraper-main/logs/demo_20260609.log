@@ -1,0 +1,16 @@
+2026-06-09 19:42:26 | INFO     | demo | Running DEMO against books.toscrape.com
+2026-06-09 19:42:26 | INFO     | demo | Fetching books.toscrape.com...
+2026-06-09 19:42:26 | INFO     | demo | Scraped 0 books
+2026-06-09 19:42:26 | INFO     | demo | Stored 0 books to 'demo_books'
+2026-06-09 19:42:26 | ERROR    | demo | Demo failed: no such table: demo_books
+Traceback (most recent call last):
+  File "/home/claude/smart_scraper/main.py", line 214, in demo_mode
+    summary = analytics.ecommerce_summary(table_name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/smart_scraper/analytics.py", line 218, in ecommerce_summary
+    records = self.db.query(table_name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/smart_scraper/database.py", line 215, in query
+    cursor = conn.execute(sql, params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: demo_books

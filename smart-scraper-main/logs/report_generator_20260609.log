@@ -1,0 +1,2 @@
+2026-06-09 19:43:03 | INFO     | report_generator | CSV exported: reports/test_jobs_20260609_194303.csv (7 rows)
+2026-06-09 19:43:04 | INFO     | report_generator | Excel exported: reports/test_jobs_report_20260609_194303.xlsx (7 rows, ['Raw Data', 'Analytics Summary', 'Quick Stats'] sheets)
